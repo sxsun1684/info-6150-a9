@@ -24,26 +24,60 @@
 <!-- Edit Modal -->
 <section id="editModal" class="modal">
     <div class="modal-content">
-        <h2>Edit TV Show</h2>
 
-        <form id="editForm">
-            <label>Title: <input name="title"></label>
-            <label>Creator: <input name="creator"></label>
-            <label>Year: <input type="number" name="year"></label>
-            <label>Rating: <input type="number" name="rating"></label>
-            <label>Director: <input name="director"></label>
-            <label>Seasons: <input type="number" name="seasons"></label>
-            <label>Actors: <input name="actor" placeholder="A,B,C"></label>
-            <label>Genre: <input name="genre" placeholder="Horror,Comedy"></label>
-            <label>Description: <textarea name="description" rows="3"></textarea></label>
-            <label>Image URL: <input name="avatar"></label>
+        <div class="modal-header">
+            <h2>Edit TV Show</h2>
+        </div>
 
-            <div class="modal-buttons">
-                <button type="submit" class="save-btn">Save</button>
-                <button type="button" id="closeModal" class="cancel-btn">Cancel</button>
-            </div>
+        <div class="modal-body">
+            <form id="editForm">
+                <label>Title:
+                    <input name="title" required>
+                </label>
 
-        </form>
+                <label>Creator:
+                    <input name="creator" required>
+                </label>
+
+                <label>Year:
+                    <input type="number" name="year" required>
+                </label>
+
+                <label>Rating:
+                    <input type="number" name="rating" required>
+                </label>
+
+                <label>Director:
+                    <input name="director" required>
+                </label>
+
+                <label>Seasons:
+                    <input type="number" name="seasons" required>
+                </label>
+
+                <label>Actors:
+                    <input name="actor" placeholder="A,B,C">
+                </label>
+
+                <label>Genre:
+                    <input name="genre" placeholder="Horror,Comedy">
+                </label>
+
+                <label>Description:
+                    <textarea name="description" rows="3"></textarea>
+                </label>
+
+                <label>Image URL:
+                    <input name="avatar">
+                </label>
+            </form>
+        </div>
+
+        <div class="modal-footer">
+            <button type="submit" form="editForm" class="save-btn">Save</button>
+            <button type="button" id="closeModal" class="cancel-btn">Cancel</button>
+        </div>
+
     </div>
 </section>
 
@@ -52,6 +86,8 @@
 </footer>
 
 <script src="config.js"></script>
+<script src="validation.js"></script>
 <script src="index.js"></script>
+
 </body>
 </html>
